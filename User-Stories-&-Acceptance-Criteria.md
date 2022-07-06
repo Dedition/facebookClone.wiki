@@ -86,8 +86,6 @@
 
 • As a logged in user, I will be able to DELETE my own comments on an already existing post
 
-# 4. Images 
-
 
 
 
