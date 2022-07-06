@@ -65,7 +65,7 @@
 
 • I will have a button to delete the post
 
-# 2. Comments
+# 3. Comments
 
 ### CREATE 
 
