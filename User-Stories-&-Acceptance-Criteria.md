@@ -15,11 +15,50 @@
 
 ### READ
 
-* As a signed-out user, they will be sent to the splash page. There should be a button that redirects them to the login/signup form page.
-* As a signed-out user, if they have not entered valid credentials the application will let me know that they added invalid information.
-* Upon successful login, they will be navigated to the landing page and should see their profile icon, servers, (online) friends list and an inbox.
+* As a signed-out user, they will be sent to the splash page. There should be a button that redirects them to the login/signup form page
+
+* As a signed-out user, if they have not entered valid credentials the application will let me know that they added invalid information
+
+* Upon successful login, they will be navigated to the landing page and should see their profile icon, servers, (online) friends list and an inbox
 
 **Acceptance Criteria:**
 
 * There will be two individual buttons that will send a signed-out user to the login form page or to a register form page
+
 * New users will have a sign-up form and recurring users will have a log-in form
+
+## Post
+
+### Read
+
+• As a logged-in user, I will be able to read POST from other users 
+
+**Acceptance Criteria:**
+
+• I will have a button to navigate to my home page.
+
+## Create
+• As a logged-in user, I will be able to create a post on the home page.
+
+**Acceptance Criteria:**
+
+• I will have a button to bring up a form to create a post
+
+• Upon inputting all the necessary information, I can click a button to submit the form to create a post
+
+## Update
+• As a logged-in user, I will be able to edit my own post
+
+**Acceptance Criteria:**
+
+• I will have a button to bring up a form to edit a certain post.
+
+• I will have a button that will submit the form to update the post.
+
+## Delete
+
+• As a logged-in user, I will be able to delete my own posts.
+
+**Acceptance Criteria:**
+
+• I will have a button to delete the post
