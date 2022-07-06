@@ -27,7 +27,7 @@
 
 * New users will have a sign-up form and recurring users will have a log-in form
 
-# 2.Post
+# 2. Post
 
 ### Create
 
@@ -82,7 +82,6 @@
 ### DELETE 
 
 • As a logged in user, I will be able to DELETE my own comments on an already existing post
-
 
 
 
