@@ -32,7 +32,7 @@
 
 # 2. Post
 
-### Create
+### CREATE
 
 • As a logged-in user, I will be able to create a post on the home page
 
@@ -40,7 +40,7 @@
 
 • I will have a button to bring up a form to create a post
 
-### Read
+### READ
 
 • As a logged-in user, I will be able to read POST from other users
 
@@ -50,7 +50,7 @@
 
 • Upon adding, I can click a button to submit the form to create a post
 
-### Update
+### UPDATE
 
 • As a logged-in user, I will be able to edit my own post
 
@@ -60,7 +60,7 @@
 
 • I will have a button that will submit the form to update the post
 
-### Delete
+### DELETE
 
 • As a logged-in user, I will be able to delete my own posts
 
