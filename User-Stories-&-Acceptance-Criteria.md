@@ -88,8 +88,6 @@
 
 # 4. Images 
 
-### CREATE
-
 
 
 
