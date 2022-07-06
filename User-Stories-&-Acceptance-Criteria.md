@@ -64,3 +64,26 @@
 **Acceptance Criteria:**
 
 • I will have a button to delete the post
+
+## Comments
+
+### CREATE 
+
+• As a logged in user, I will be able to CREATE comments on an already existing post
+
+### READ
+
+• As a logged in user, I will be able to READ comments on an already existing post
+
+### UPDATE
+
+• As a logged in user, I will be able to UPDATE my own comments on an already existing post
+
+### DELETE 
+
+• As a logged in user, I will be able to DELETE my own comments on an already existing post
+
+
+
+
+
