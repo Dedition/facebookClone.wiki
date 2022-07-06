@@ -4,28 +4,31 @@
 
 ### CREATE
  
-* As a first-time user, I will be able to click a button to POST a register form
-* As a recurring user, I will be able to click a button to POST a log-in form
-* I will be navigated to the landing page upon successfully registering or logging in
+• As a first-time user, I will be able to click a button to POST a register form
+
+• As a recurring user, I will be able to click a button to POST a log-in form
+
+• I will be navigated to the landing page upon successfully registering or logging in
 
 **Acceptance Criteria:**
 
-* There will be a button to be able to register a new user
-* Error messages will occur if invalid information has been attempted to POST for login and register form
+• There will be a button to be able to register a new user
+
+• Error messages will occur if invalid information has been attempted to POST for login and register form
 
 ### READ
 
-* As a signed-out user, they will be sent to the splash page. There should be a button that redirects them to the login/signup form page
+• As a signed-out user, they will be sent to the splash page. There should be a button that redirects them to the login/signup form page
 
-* As a signed-out user, if they have not entered valid credentials the application will let me know that they added invalid information
+• As a signed-out user, if they have not entered valid credentials the application will let me know that they added invalid information
 
-* Upon successful login, they will be navigated to the landing page and should see their profile icon, servers, (online) friends list and an inbox
+• Upon successful login, they will be navigated to the landing page and should see their profile icon, servers, (online) friends list and an inbox
 
 **Acceptance Criteria:**
 
-* There will be two individual buttons that will send a signed-out user to the login form page or to a register form page
+• There will be two individual buttons that will send a signed-out user to the login form page or to a register form page
 
-* New users will have a sign-up form and recurring users will have a log-in form
+• New users will have a sign-up form and recurring users will have a log-in form
 
 # 2. Post
 
@@ -82,6 +85,10 @@
 ### DELETE 
 
 • As a logged in user, I will be able to DELETE my own comments on an already existing post
+
+# 4. Images 
+
+### CREATE
 
 
 
