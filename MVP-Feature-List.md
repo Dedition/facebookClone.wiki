@@ -1,4 +1,4 @@
-# Features
+# Features 
 
 ## New account creation, login, log out and guest/demo log in
 • New users can sign up and log in.
