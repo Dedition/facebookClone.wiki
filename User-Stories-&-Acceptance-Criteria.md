@@ -29,35 +29,37 @@
 
 ## Post
 
-### Read
+### Create
 
-• As a logged-in user, I will be able to read POST from other users 
-
-**Acceptance Criteria:**
-
-• I will have a button to navigate to my home page.
-
-## Create
-• As a logged-in user, I will be able to create a post on the home page.
+• As a logged-in user, I will be able to create a post on the home page
 
 **Acceptance Criteria:**
 
 • I will have a button to bring up a form to create a post
 
-• Upon inputting all the necessary information, I can click a button to submit the form to create a post
+### Read
 
-## Update
+• As a logged-in user, I will be able to read POST from other users
+
+**Acceptance Criteria:**
+
+• I will have a button to navigate to my home page
+
+• Upon adding, I can click a button to submit the form to create a post
+
+### Update
+
 • As a logged-in user, I will be able to edit my own post
 
 **Acceptance Criteria:**
 
-• I will have a button to bring up a form to edit a certain post.
+• I will have a button to bring up a form to edit a certain post
 
-• I will have a button that will submit the form to update the post.
+• I will have a button that will submit the form to update the post
 
-## Delete
+### Delete
 
-• As a logged-in user, I will be able to delete my own posts.
+• As a logged-in user, I will be able to delete my own posts
 
 **Acceptance Criteria:**
 
