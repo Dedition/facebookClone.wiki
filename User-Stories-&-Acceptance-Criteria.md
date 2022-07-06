@@ -74,17 +74,76 @@
 
 • As a logged in user, I will be able to CREATE comments on an already existing post
 
+**Acceptance Criteria:**
+
+• I will be able to see a button on a post where there will be an input field that I can enter content on to submit
+
 ### READ
 
 • As a logged in user, I will be able to READ comments on an already existing post
 
+**Acceptance Criteria:**
+
+• I will be able to read comments on a post
+
 ### UPDATE
 
-• As a logged in user, I will be able to UPDATE my own comments on an already existing post
+• As a logged in user, I will be able to UPDATE my own comments on an already existing post 
+
+**Acceptance Criteria:**
+
+• I will be able to activate a form to edit my own comment
+• I can submit the edit form by pressing enter
+• I can see a status update on the comment saying whether it's an edited comment or not
 
 ### DELETE 
 
 • As a logged in user, I will be able to DELETE my own comments on an already existing post
+
+**Acceptance Criteria:**
+
+• I can see a button to allow me to delete my comment
+
+***
+# Stretch Goals
+***
+
+# 4. _Friends_
+
+### CREATE
+
+* As a logged-in user, I will be able to send a request to add a user
+
+**Acceptance Criteria:**
+
+* A button should appear when a logged-in user finds a user and it should allow them to add a friend
+
+### READ
+
+* As a logged-in user, I will be able to see all my friends on a friend list
+* As a logged-in user, I will be able to see all my pending friend requests
+
+**Acceptance Criteria:**
+
+* A logged-in user will be able to click a button that allows them to view a list of their friend
+* A logged-in user will be able to click a button that allows them to view a list of their friend requests
+
+### UPDATE
+
+* As a logged-in user, I will be able to cancel any of my friend requests
+
+**Acceptance Criteria:**
+
+* A logged-in user will see a button that allows them to cancel their friend request
+
+### DELETE 
+
+* As a logged-in user, I will be able to DELETE a friend
+
+**Acceptance Criteria:**
+
+* A logged-in user should have the ability to DELETE the friend request 
+
 
 
 
